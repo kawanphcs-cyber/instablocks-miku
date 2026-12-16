@@ -1,0 +1,20 @@
+/* kwinstblocks Diversão · jogo da memória local/offline */
+.fun-screen { --fun-ink:#173c46; --fun-teal:#168f9a; --fun-soft:#d9f7f2; color:var(--fun-ink); }
+.fun-shell { max-width:520px; margin:0 auto; }
+.fun-heading { display:flex; align-items:center; gap:12px; margin:0 0 14px; }
+.fun-heading h1 { margin:0; flex:1; }
+.fun-back { background:#e1f4f1; color:#086d76; padding:9px 12px; min-height:44px; white-space:nowrap; }
+.fun-intro { margin:0 0 14px; color:#526f73; }
+.fun-panel { background:#fff; border:1px solid #d4ebe8; border-radius:18px; padding:16px; box-shadow:0 8px 24px rgba(23,60,70,.06); }
+.fun-stats { display:flex; justify-content:space-between; gap:10px; margin-bottom:14px; font-weight:700; }
+.fun-stats span { background:#e4f7f4; border-radius:999px; padding:6px 11px; }
+.fun-board { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:9px; }
+.fun-card { min-width:0; min-height:76px; aspect-ratio:1; padding:5px; border:2px solid #bce7e1; border-radius:15px; background:linear-gradient(145deg,#e9fbf7,#d4f3ed); color:#087c87; font-size:clamp(25px,9vw,38px); box-shadow:0 3px 0 #b4ddd8; transition:transform .14s ease,background .14s ease; }
+.fun-card:not(:disabled):active { transform:scale(.95); }
+.fun-card[aria-pressed="true"], .fun-card.is-matched { background:#fff0f5; border-color:#f4bfd1; box-shadow:0 3px 0 #edccda; }
+.fun-card.is-matched { cursor:default; }
+.fun-controls { display:flex; justify-content:center; margin-top:14px; }
+.fun-message { min-height:1.6em; margin:12px 0 0; text-align:center; font-weight:650; color:#087c87; }
+.fun-note { margin:10px 0 0; text-align:center; color:#526f73; font-size:13px; }
+@media (max-width:380px) { .fun-board{gap:7px}.fun-card{min-height:64px;border-radius:12px}.fun-panel{padding:12px}.fun-heading{gap:7px}.fun-heading h1{font-size:25px} }
+@media (prefers-reduced-motion:reduce) { .fun-card{transition:none} }
